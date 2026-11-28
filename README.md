@@ -1,4 +1,4 @@
-# Mittal Kumar Singh
+# Mittal Singh
 
 Frontend engineer in Gurugram, India, with 3+ years of experience. I contribute to open-source frontend projects — UI fixes, accessibility improvements, and TypeScript/JavaScript features in other organizations' repositories.
 
